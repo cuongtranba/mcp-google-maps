@@ -11,11 +11,15 @@ An MCP server for [google.com](https://www.google.com/maps), built with [mcp-any
 
 ## Install
 
+Until this package is on npm, run it from GitHub with bun:
+
 ```sh
-bunx @cuongtran001/mcp-google-maps install --client claude-code   # or claude-desktop, cursor, print
-bunx @cuongtran001/mcp-google-maps login                          # log in once; --from dia|chrome reuses a browser you are signed in to
-bunx @cuongtran001/mcp-google-maps eval                           # prove the tools work on your account
+claude mcp add mcp-google-maps -- bunx github:cuongtranba/mcp-google-maps serve   # Claude Code; other clients: command "bunx", args ["github:cuongtranba/mcp-google-maps", "serve"]
+bunx github:cuongtranba/mcp-google-maps eval                                  # prove the tools work on your account (--writes also posts and cleans up)
+bunx github:cuongtranba/mcp-google-maps doctor                                # check agent-browser, Chrome, the keychain and saved state
 ```
+
+Once it is published as `@cuongtran001/mcp-google-maps`, `bunx @cuongtran001/mcp-google-maps install --client claude-code` (or `claude-desktop`, `cursor`, `print`) adds it for you.
 
 ## Tools
 
