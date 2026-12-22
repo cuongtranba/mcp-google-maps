@@ -30,7 +30,7 @@ bunx github:cuongtranba/mcp-google-maps serve --http --port 7343
 claude mcp add --transport http mcp-google-maps http://127.0.0.1:7343/mcp
 ```
 
-The first time a client connects, your browser shows a consent page: type the approval code the server printed, and approve. A client that asked only for `read` is asked again for `write` the first time it posts or deletes. `bunx github:cuongtranba/mcp-google-maps clients` lists approved clients; `clients revoke all` ends their access. The server listens on 127.0.0.1 only and refuses web pages from other origins.
+The first time a client connects, your browser shows a consent page: press **Allow**. A client that asked only for `read` is asked again for `write` the first time it posts or deletes. `bunx github:cuongtranba/mcp-google-maps clients` lists approved clients; `clients revoke all` ends their access. The server listens on 127.0.0.1 only and refuses web pages from other origins.
 
 ## Tools
 
